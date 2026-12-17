@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000709-C4A5-CubicalTilingCutoffLowerBoundWhenDimensionPlusOneIsPrime",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "7e6ade249885b6adae6019306ec7bd09f9c9e6a3221eae5491839b65b5aae424",
+      "source": {
+        "revision": "2aafeb9f5807eafad26c8a5ed95104f8c51eccae",
+        "path": "README.md",
+        "sha256": "cfeb9b89e4dc09efb7c265e31dc3fb64f70f98d753138c9fe7134046dd882a81",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section II, printed page 199 (PDF page 3), paragraph after equation (2), sentence beginning “I am certain”.",
+        "prior_credit": "Erdős states the prime-case conjecture explicitly. He credits Hadwiger with the tiling problem and C. Meier with defining the cutoff. Connor and Marmorino give bounds for the cutoff, including an upper bound for these prime dimensions."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does the strict inequality $c(n)>n^n$ hold for every integer $n\\ge 2$ for which $n+1$ is prime?",
+          "title": "Erdős’s cubical tiling cutoff conjecture when the dimension plus one is prime",
+          "value": "This tests the strict lower bound in every dimension whose successor is prime, where Erdős specified the factor and the strict inequality."
+        },
+        "zh": {
+          "statement": "对每个满足 $n+1$ 为素数的整数 $n\\ge 2$，是否都有严格不等式 $c(n)>n^n$？",
+          "title": "埃尔德什关于维数加一为素数时立方体剖分门槛的猜想",
+          "value": "本题检验维数加一为素数时的严格下界。埃尔德什在原文中明确给出了比较量和严格不等号。"
+        }
+      }
+    }
+  }
 }
